@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>BYRIZIQ</title>
+  <meta name="description" content="@feelthisray - Script HTML by Feeldream Repl Co">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+
+  <link rel="icon" type="image/svg+xml" href="riziq.jpg"> 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://htmlku.com/hanyabuatmu/style.css">
+  <script src="https://unpkg.com/typeit@8.7.0/dist/index.umd.js"></script>
+
+</head>
+<body>
+  <audio src="lagu.mp3" id="linkmp3" class="hidden"></audio>
+	<div class="overlay">
+    <div class="loading-message">Hai lo!<br>Tunggu sebentar ya nis..</div>
+     <div id="loveIn" class="blocklove">
+        <a href="#" target="_blank" class="lovein"></a>
+        <p id="ket">pencet lovenya!</p>
+     </div>
+   </div>
+   
+   <div id="bodyblur">
+     <img src="gambar2.jpg" id="wallpaper"/>
+     <div id="thisblur"></div>
+   </div>
+   
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <div id="stiker1" class="scale0 stiker">
+                    <img src="gambar3.jpg" />
+                </div>
+                <h1 id="teks1" class="scale0 quicksand" style="font-size: 22px;">haii cantik 😁<br><br> >>>>
+                </h1>
+            </div>
+
+            <div class="swiper-slide">
+                <div id="stiker2" class="scale0 stiker">
+                    <img src="gambar8.jpg" />
+                </div>
+                <h1 id="teks2" class="scale0 quicksand" style="font-size: 18px;">ekhem<br>agak alay tpi gpp <br><br> >>>></h1>
+            </div>
+
+            <div class="swiper-slide">
+                <div id="stiker3" class="scale0 sertifikat">
+				    <img src="gambar2.jpg" alt="Sertifikat">
+				    
+				    <div id="teks3" class="scale0 text-overlay">
+					    <div class="real">Cheers to your birthday!<span style="color:red"></span></div>
+				        <h1 class="main-title"></h1>
+				        <div class="sub-title"></div>
+				        <div class="content"></div>
+				        <h1 style="font-size:25px;margin:5px;text-decoration: underline;text-decoration-color:pink">Anissa</h1>
+				        <div class="content"><br></div>
+				    </div>
+				</div>
+            </div>
+            
+            <div class="swiper-slide">
+                <div id="stiker4" class="scale0 stiker" style="margin-top:50px">
+                    <img id="stikerAkhir1" src="https://feeldreams.github.io/peachheart.gif" />
+                    <img id="stikerAkhir2" class="hidden" src="gambar1.jpg" />
+                    <img id="stikerAkhir3" class="hidden" src="gambar1.jpg" />
+                </div>
+                <div id="scroll-container" class="blocktext">
+                    <h1 id="teks4" class="scale0 quicksand" style="font-size: 17px;font-weight:400"><b style="font-size:20px;font-weight:700">Yeaayy!! 🥳</b><br><br>Simpen sertifikatnya baik²,<br>jangan sampe ilang yaa 🫣💐</h1>
+                    <h1 >I Love Youu</span></h1>
+                    <!-- Emoji Bisa Lebih dari 1 -->
+                    <script>const emojiAcak = ]</script>
+                    <script>const emojiAkhir = ['💐']</script>
+                </div>
+            </div>
+
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> 	 
+	<script src="https://htmlku.com/hanyabuatmu/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<body style="overflow:hidden; background:#f0f0f0;">
+    <canvas id="confetti" style="position:absolute; top:0; left:0;"></canvas>
+    <h1 style="text-align:center; position:relative; z-index:1;">🎉 PARTY TIME! 🎉</h1>
+    <script>
+        const canvas = document.getElementById('confetti');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        let particles = [];
+        for(let i=0; i<100; i++) {
+            particles.push({x: Math.random()*canvas.width, y: Math.random()*canvas.height, r: Math.random()*5+2, d: Math.random()*10, color: `hsl(${Math.random()*360}, 100%, 50%)`});
+}
+        function draw() {
+            ctx.clearRect(0,0,canvas.width, canvas.height);
+            particles.forEach(p => {
+                ctx.beginPath(); ctx.fillStyle = p.color; ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.fill();
+                p.y += Math.cos(p.d) + 1 + p.r/2; p.x += Math.sin(0)*2;
+                if(p.y > canvas.height) p.y = -10;
+            });
+            requestAnimationFrame(draw);
+        }
+        draw();
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<style>
+    .balloon { width: 100px; height: 120px; background: #ff4757; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%; position: absolute; bottom: -150px; animation: float 5s infinite ease-in; }
+    @keyframes float { to { bottom: 100vh; transform: translateX(50px); } }
+</style>
+<body>
+    <div class="balloon" style="left:20%;"></div>
+    <div class="balloon" style="left:50%; background:#3742fa; animation-delay:1s;"></div>
+    <div class="balloon" style="left:80%; background:#2ed573; animation-delay:2s;"></div>
+</body>
+</html>
